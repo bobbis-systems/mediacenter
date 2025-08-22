@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Display Settings
+Exec=/home/media/bin/display/display-menu.sh
+Terminal=true
+Type=Application
+Icon=video-display
+Categories=System;
